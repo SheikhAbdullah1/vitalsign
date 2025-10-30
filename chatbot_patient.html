@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VitalSigns Lab Assistant</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ece9ff, #f7f7ff);
+    }
+
+    .center-box {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fff;
+      width: 720px;
+      height: 680px;
+      border-radius: 18px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      font-size: 2.1em;
+      font-weight: 700;
+      /* background: linear-gradient(90deg, #ED495C, rgb(254, 145, 157)); */
+      background-color: #ED495C;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+      position: relative;
+      margin: 20px 0 5px;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    header h1::after {
+      content: '🧪';
+      position: absolute;
+      right: -35px;
+      top: -5px;
+      font-size: 1.3em;
+    }
+
+    header h2 {
+      color: #333;
+      font-size: 1.3em;
+      font-weight: 500;
+      margin: 5px 0 8px;
+      animation: fadeIn 1.1s ease-in;
+    }
+
+    header h2 span {
+      display: inline-block;
+      animation: wave 2s infinite;
+      transform-origin: 70% 70%;
+    }
+
+    header p {
+      color: #555;
+      font-size: 1rem;
+      margin-top: 5px;
+      letter-spacing: 0.3px;
+      animation: fadeIn 1.2s ease-in;
+    }
+
+    iframe {
+      border: none;
+      margin-top: 25px;
+      border-radius: 12px;
+      width: 75%;
+      height: 500px;
+      box-shadow: 0 4px 16px rgba(108, 99, 255, 0.15);
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-15px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes wave {
+
+      0%,
+      100% {
+        transform: rotate(0deg);
+      }
+
+      25% {
+        transform: rotate(14deg);
+      }
+
+      50% {
+        transform: rotate(-8deg);
+      }
+
+      75% {
+        transform: rotate(14deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="center-box">
+    <header>
+      <h1>Welcome to VitalSigns Lab Assistant</h1>
+      <h2>Hello Patient <span>👋</span></h2>
+      <p>Your intelligent health companion is ready to assist you!</p>
+    </header>
+
+    <iframe src="https://widget.kommunicate.io/chat?appId=9e1204db3698b06bbae02db29557c190"
+      allow="microphone; geolocation;">
+    </iframe>
+  </div>
+</body>
+
+</html>
